@@ -1,4 +1,4 @@
-<p><a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%90%9F%20%EC%A0%80%EB%85%81%20%ED%9A%9F%EC%A7%91-D0D7DE?style=for-the-badge" alt="🐟 저녁 횟집" width="260"></a> <a href="CAFE.md"><img src="https://img.shields.io/badge/%E2%98%95%20%EC%8B%9D%EC%82%AC%20%ED%9B%84%20%EC%B9%B4%ED%8E%98-1F6FEB?style=for-the-badge" alt="☕ 식사 후 카페" width="260"></a></p>
+<p><a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%90%9F%20%EC%A0%80%EB%85%81%20%ED%9A%9F%EC%A7%91-D0D7DE?style=for-the-badge" alt="🐟 저녁 횟집" width="260"></a> <a href="CAFE.md"><img src="https://img.shields.io/badge/%E2%98%95%20%EC%8B%9D%EC%82%AC%20%ED%9B%84%20%EC%B9%B4%ED%8E%98-1F6FEB?style=for-the-badge" alt="☕ 식사 후 카페" width="280"></a></p>
 
 # 강릉 1월 여행: 저녁 횟집 후보
 
