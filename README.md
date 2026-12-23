@@ -129,53 +129,43 @@
 
 ## 내부·외부 사진
 
+왼쪽이 내부, 오른쪽이 외부입니다.
+
 ### 회센타대원호
 
 [네이버 지도에서 보기](https://map.naver.com/p/entry/place/1621516529)
 
-| 내부 | 외부 |
-|---|---|
-| <img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjExMjZfODcg%2FMDAxNzk1NjYxNDE3MjEz.RlONxyM4L4js0a9mnn0fZeHfN2UjOLZrP1DrTeUp61gg.yhYxTCxARyswYlWoCYnQ_AKlzygqFLw9ctjSreaarAkg.JPEG%2F4.JPG" alt="회센타대원호 내부" width="360"> | <img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjEyMTRfMTY2%2FMDAxNzk3MjE4NDA0ODg1.3eaH0HaiOkiotubSDiaF87oninD4Ts5jnENXSWoiWRQg.IV4Tis8hUYVD9pmGF96CkRr988z437fKPbob2UF1mTgg.JPEG%2F02.jpg" alt="회센타대원호 외부" width="360"> |
+<p><img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjExMjZfODcg%2FMDAxNzk1NjYxNDE3MjEz.RlONxyM4L4js0a9mnn0fZeHfN2UjOLZrP1DrTeUp61gg.yhYxTCxARyswYlWoCYnQ_AKlzygqFLw9ctjSreaarAkg.JPEG%2F4.JPG" alt="회센타대원호 내부" height="180"><img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjEyMTRfMTY2%2FMDAxNzk3MjE4NDA0ODg1.3eaH0HaiOkiotubSDiaF87oninD4Ts5jnENXSWoiWRQg.IV4Tis8hUYVD9pmGF96CkRr988z437fKPbob2UF1mTgg.JPEG%2F02.jpg" alt="회센타대원호 외부" height="180"></p>
 
 ### 사천어가
 
 [네이버 지도에서 보기](https://map.naver.com/p/entry/place/2018477777)
 
-| 내부 | 외부 |
-|---|---|
-| <img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjA3MDJfMTc4%2FMDAxNzgyOTk4OTc5NDM2.8ZEvFv6PDKoZRYUxzRP9Tt1AHWsDSfHGDZsLleQ7FJ8g.rOIDd1IwDnL0J6YBeZUypqK406FP9zvNzFCGKcNyJA0g.JPEG%2FIMG%EF%BC%BF6263.JPG" alt="사천어가 내부" width="360"> | <img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjA5MTlfMTI0%2FMDAxNzg5ODIwMjc1MTY1.JSkHkEhzDMx19nU5NFT3ncrfgCm6qKN_zGIigWIwrwcg.hXROFklC-HGgmpgQ8yu83xs8CgS4NzcwX9bUgAYA1-sg.JPEG%2F900_dji_mimo_20260919_131722_0037_1789794684973_photo.jpg" alt="사천어가 외부" width="360"> |
+<p><img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjA3MDJfMTc4%2FMDAxNzgyOTk4OTc5NDM2.8ZEvFv6PDKoZRYUxzRP9Tt1AHWsDSfHGDZsLleQ7FJ8g.rOIDd1IwDnL0J6YBeZUypqK406FP9zvNzFCGKcNyJA0g.JPEG%2FIMG%EF%BC%BF6263.JPG" alt="사천어가 내부" height="180"><img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjA5MTlfMTI0%2FMDAxNzg5ODIwMjc1MTY1.JSkHkEhzDMx19nU5NFT3ncrfgCm6qKN_zGIigWIwrwcg.hXROFklC-HGgmpgQ8yu83xs8CgS4NzcwX9bUgAYA1-sg.JPEG%2F900_dji_mimo_20260919_131722_0037_1789794684973_photo.jpg" alt="사천어가 외부" height="180"></p>
 
 ### 그린횟집
 
 [네이버 지도에서 보기](https://map.naver.com/p/entry/place/11818173)
 
-| 내부 | 외부 |
-|---|---|
-| <img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjEyMDRfMTY2%2FMDAxNzk2MzY4Njk3MTI0.aZ_O6zFjo1s-hW_Z0BxXGcFuV3xLjMFDILfTvxcp_Wog.zcYkaXUhv0K43LsAg7Q-z-kuh0QqbOPUX9-zMcOBi0cg.JPEG%2F1005-20261204-155304.jpg" alt="그린횟집 내부" width="360"> | <img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjExMjdfMTIz%2FMDAxNzk1NzgwODMwODUx.4AUAdR3sByjS_V7ZOKm82etjNijpO0gttyg-tq4KJCog.Jebfj7T6MSWadWIrxc9no6xI8MawDGX47MH7Z_Ww9ckg.JPEG%2F%EA%B0%95%EB%A6%89_%EA%B7%B8%EB%A6%B0%ED%9A%9F%EC%A7%91_%EC%97%AC%ED%96%89_(2).jpg" alt="그린횟집 외부" width="360"> |
+<p><img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjEyMDRfMTY2%2FMDAxNzk2MzY4Njk3MTI0.aZ_O6zFjo1s-hW_Z0BxXGcFuV3xLjMFDILfTvxcp_Wog.zcYkaXUhv0K43LsAg7Q-z-kuh0QqbOPUX9-zMcOBi0cg.JPEG%2F1005-20261204-155304.jpg" alt="그린횟집 내부" height="180"><img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjExMjdfMTIz%2FMDAxNzk1NzgwODMwODUx.4AUAdR3sByjS_V7ZOKm82etjNijpO0gttyg-tq4KJCog.Jebfj7T6MSWadWIrxc9no6xI8MawDGX47MH7Z_Ww9ckg.JPEG%2F%EA%B0%95%EB%A6%89_%EA%B7%B8%EB%A6%B0%ED%9A%9F%EC%A7%91_%EC%97%AC%ED%96%89_(2).jpg" alt="그린횟집 외부" height="180"></p>
 
 ### 사천포구횟집
 
 [네이버 지도에서 보기](https://map.naver.com/p/entry/place/1829419071)
 
-| 내부 | 외부 |
-|---|---|
-| <img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjEyMDNfOTMg%2FMDAxNzk2MjkxMDE3ODU1.bqhNiPA07nTlhBQOa7M-YCypkzC5SQ_Rhml7B_06ty8g.8gyHuoS-tJshoc-lg54QYAfulmF_UJsqFRpzsQYRCysg.JPEG%2FKakaoTalk_20261203_182310360_14.jpg" alt="사천포구횟집 내부" width="360"> | <img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjEyMDNfMTI4%2FMDAxNzk2MjkxMDA1NTk2.zmrMWfKathS0gE5gzvIliP5UxRelmQdOnWOT9Vh49fwg.TbbuDoyXW_suYxPP1SCbg_LCiHd7tVLgH0PfSDKyge4g.JPEG%2FKakaoTalk_20261203_182310360_04.jpg" alt="사천포구횟집 외부" width="360"> |
+<p><img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjEyMDNfOTMg%2FMDAxNzk2MjkxMDE3ODU1.bqhNiPA07nTlhBQOa7M-YCypkzC5SQ_Rhml7B_06ty8g.8gyHuoS-tJshoc-lg54QYAfulmF_UJsqFRpzsQYRCysg.JPEG%2FKakaoTalk_20261203_182310360_14.jpg" alt="사천포구횟집 내부" height="180"><img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjEyMDNfMTI4%2FMDAxNzk2MjkxMDA1NTk2.zmrMWfKathS0gE5gzvIliP5UxRelmQdOnWOT9Vh49fwg.TbbuDoyXW_suYxPP1SCbg_LCiHd7tVLgH0PfSDKyge4g.JPEG%2FKakaoTalk_20261203_182310360_04.jpg" alt="사천포구횟집 외부" height="180"></p>
 
 ### 일출대게횟집
 
 [네이버 지도에서 보기](https://map.naver.com/p/entry/place/15705059)
 
-| 내부 | 외부 |
-|---|---|
-| <img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjEyMjBfNTAg%2FMDAxNzk3NzYxNjc1ODM0.obhO-YNPjf9xDlMh9wZTfdAgYXwFys6W_mE_M7VvYl8g.GB-sOKre3MBBxxWxE4ermf2Ld5vICRQFSrqARXsAlK4g.JPEG%2F900_20260918_115623.jpg" alt="일출대게횟집 내부" width="360"> | <img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjEyMThfMjEz%2FMDAxNzk3NTUzNjE3MTU3.-5_f7VuQMgdHORjGjc995eqNwtzZr6gJNnX8Fs-5BdQg.-kQKBvSk-5jTusD4vo-U-08bKuY3N9UlI7SPcH4JlaMg.JPEG%2F900_20260918_115316.jpg" alt="일출대게횟집 외부" width="360"> |
+<p><img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjEyMjBfNTAg%2FMDAxNzk3NzYxNjc1ODM0.obhO-YNPjf9xDlMh9wZTfdAgYXwFys6W_mE_M7VvYl8g.GB-sOKre3MBBxxWxE4ermf2Ld5vICRQFSrqARXsAlK4g.JPEG%2F900_20260918_115623.jpg" alt="일출대게횟집 내부" height="180"><img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjEyMThfMjEz%2FMDAxNzk3NTUzNjE3MTU3.-5_f7VuQMgdHORjGjc995eqNwtzZr6gJNnX8Fs-5BdQg.-kQKBvSk-5jTusD4vo-U-08bKuY3N9UlI7SPcH4JlaMg.JPEG%2F900_20260918_115316.jpg" alt="일출대게횟집 외부" height="180"></p>
 
 ### 네모횟집 강릉본점
 
 [네이버 지도에서 보기](https://map.naver.com/p/entry/place/2069312051)
 
-| 내부 | 외부 |
-|---|---|
-| <img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjExMDlfNTEg%2FMDAxNzk0MjI5OTUzMzA2.BOo61kEQHWyimXxttCPPE8HqfCMvr2CdMzKF0UVOrl4g.0ObYuceiot2dAcLCDvI3PW5naPcG0H5im26hkSA_Pwkg.JPEG%2F900_20261107_194148.jpg" alt="네모횟집 강릉본점 내부" width="360"> | <img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjExMzBfMzMg%2FMDAxNzk2MDA1NzIyNDU3.RbT5z8mJreqZoH-FoG35ZlvLYL1LkkQcTMIF1ucGA1Ig.Q-kURqeYr-Ln57Kd02CccVofU_4t3Pl36ButAhNLHZAg.JPEG%2FIMG_6990.JPEG%2F2048x1536" alt="네모횟집 강릉본점 외부" width="360"> |
+<p><img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjExMDlfNTEg%2FMDAxNzk0MjI5OTUzMzA2.BOo61kEQHWyimXxttCPPE8HqfCMvr2CdMzKF0UVOrl4g.0ObYuceiot2dAcLCDvI3PW5naPcG0H5im26hkSA_Pwkg.JPEG%2F900_20261107_194148.jpg" alt="네모횟집 강릉본점 내부" height="180"><img src="https://search.pstatic.net/common/?autoRotate=true&amp;type=w560_sharpen&amp;src=https%3A%2F%2Fblogfiles.pstatic.net%2FMjAyNjExMzBfMzMg%2FMDAxNzk2MDA1NzIyNDU3.RbT5z8mJreqZoH-FoG35ZlvLYL1LkkQcTMIF1ucGA1Ig.Q-kURqeYr-Ln57Kd02CccVofU_4t3Pl36ButAhNLHZAg.JPEG%2FIMG_6990.JPEG%2F2048x1536" alt="네모횟집 강릉본점 외부" height="180"></p>
 
 사진 출처: 네이버 플레이스에 업체·방문자·블로그가 올린 사진을 링크로 불러옵니다. 저작권은 각 게시자에게 있으며, 원본이 삭제되면 보이지 않을 수 있습니다.
 
