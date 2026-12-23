@@ -1,6 +1,6 @@
 # 강릉 1월 여행: 식사 후 대형카페
 
-[← 저녁 횟집 후보](README.md)
+[![← 저녁 횟집 보기](https://img.shields.io/badge/%E2%86%90%20%EC%A0%80%EB%85%81%20%ED%9A%9F%EC%A7%91%20%EB%B3%B4%EA%B8%B0-1F6FEB?style=for-the-badge)](README.md)
 
 - 기준: 네이버 방문자 리뷰 1만 개 이상, 숙소에서 택시 20분 이내, 저녁 식사 후 갈 수 있는 곳
 
