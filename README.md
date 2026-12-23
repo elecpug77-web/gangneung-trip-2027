@@ -1,6 +1,6 @@
-# 강릉 1월 여행: 저녁 횟집 후보
+<p><a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%90%9F%20%EC%A0%80%EB%85%81%20%ED%9A%9F%EC%A7%91-D0D7DE?style=for-the-badge" alt="🐟 저녁 횟집" height="48"></a> <a href="CAFE.md"><img src="https://img.shields.io/badge/%E2%98%95%20%EC%8B%9D%EC%82%AC%20%ED%9B%84%20%EC%B9%B4%ED%8E%98-1F6FEB?style=for-the-badge" alt="☕ 식사 후 카페" height="48"></a></p>
 
-[![☕ 식사 후 카페 보기 →](https://img.shields.io/badge/%E2%98%95%20%EC%8B%9D%EC%82%AC%20%ED%9B%84%20%EC%B9%B4%ED%8E%98%20%EB%B3%B4%EA%B8%B0%20%E2%86%92-8B5A2B?style=for-the-badge)](CAFE.md)
+# 강릉 1월 여행: 저녁 횟집 후보
 
 - 일정: 2027년 1월 9일(토), 4명
 - 이동: 서울역 → 강릉 KTX(예매 완료), 현지는 택시
